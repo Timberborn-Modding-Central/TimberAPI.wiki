@@ -1,0 +1,36 @@
+## **Dependency Injection**
+Timberborn has very robust Dependency Injection for a game. This means you can access most things in the game very easily, as you can tell Timberborn to automatically give you what you need.
+
+## Using TimberAPI to Bind your class
+Create a configurator and bind your class:
+```
+public class ExampleConfigurator : IConfigurator {
+    public void Configure(IContainerDefinition containerDefinition) {
+        containerDefinition.Bind<ExampleClass>().AsSingleton();
+    }
+}
+```
+**Register it with the game**
+`TimberAPI.Dependencies.AddConfigurator(new ExampleConfigurator());`
+
+When you Bind the class, the ExampleClass can automatically be passed any other Singleton and many other classes in the game.
+You can either pass things in via the constructor, or using [Inject] if you are a singleton. 
+
+Constructor Example
+```
+public class Example {
+    private readonly OtherClass _otherClass;
+    public Example(OtherClass otherClass) {
+        _otherClass = otherClass;
+    }
+}
+```
+or
+```
+[Inject]
+public void InjectDependencies(OtherClass otherClass) { ... whatever ... }
+```
+As long as the class you are trying to use and your class are both bound (with Bind<> and a Configurator, you can then use that service!
+
+You can also bind to different entry points with `TimberAPI.Dependencies.AddConfigurator(configurator, entryPoint)`
+You can choose InGame, MapEditor, or MainMenu for now

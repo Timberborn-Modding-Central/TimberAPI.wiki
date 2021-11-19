@@ -12,7 +12,7 @@ public class ExampleConfigurator : IConfigurator {
 ```
 **Register it with the game**
 ```c#
-TimberAPI.Dependencies.AddConfigurator(new ExampleConfigurator());
+TimberAPI.DependencyRegistry.AddConfigurator(new ExampleConfigurator());
 ```
 
 ## Using your registered/bound code

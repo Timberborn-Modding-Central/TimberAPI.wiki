@@ -3,7 +3,7 @@ Timberborn has very robust Dependency Injection for a game. This means you can a
 
 ## Using TimberAPI to Bind your class
 Create a configurator and bind your class:
-```
+```c#
 public class ExampleConfigurator : IConfigurator {
     public void Configure(IContainerDefinition containerDefinition) {
         containerDefinition.Bind<ExampleClass>().AsSingleton();
@@ -11,13 +11,16 @@ public class ExampleConfigurator : IConfigurator {
 }
 ```
 **Register it with the game**
-`TimberAPI.Dependencies.AddConfigurator(new ExampleConfigurator());`
+```c#
+TimberAPI.Dependencies.AddConfigurator(new ExampleConfigurator());
+```
 
+## Using your registered/bound code
 When you Bind the class, the ExampleClass can automatically be passed any other Singleton and many other classes in the game.
 You can either pass things in via the constructor, or using [Inject] if you are a singleton. 
 
-Constructor Example
-```
+### Constructor Example (Recommended)
+```c#
 public class Example {
     private readonly OtherClass _otherClass;
     public Example(OtherClass otherClass) {
@@ -25,12 +28,16 @@ public class Example {
     }
 }
 ```
-or
-```
+### Direct Injection (only for singletons)
+```c#
 [Inject]
 public void InjectDependencies(OtherClass otherClass) { ... whatever ... }
 ```
 As long as the class you are trying to use and your class are both bound (with Bind<> and a Configurator, you can then use that service!
 
-You can also bind to different entry points with `TimberAPI.Dependencies.AddConfigurator(configurator, entryPoint)`
+## Using a different SceneEntryPoint
+You can also bind to different entry points with 
+```c#
+TimberAPI.DependencyRegistry.AddConfigurator(configurator, entryPoint)
+```
 You can choose InGame, MapEditor, or MainMenu for now

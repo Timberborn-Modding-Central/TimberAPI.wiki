@@ -1,4 +1,4 @@
-## **Dependency Injection**
+## **How to make your code accessible to Timberborn**
 Timberborn has very robust Dependency Injection for a game. This means you can access most things in the game very easily, as you can tell Timberborn to automatically give you what you need.
 
 ## Using TimberAPI to Bind your class

@@ -52,13 +52,13 @@ public UIBuilderFragmentExample(IUIBuilder builder)
 ```
 
 ## Asset Loader
-1. Use the `IAssetRegistry` to load assets into a scene  (default asset file location `assets`)
+1. Use the `IAssetRegistry` to load assets into a scene  (default asset file location `assets`, default InGame)
 ```c#
-TimberAPI.AssetRegistry.AddSceneAssets("TimberAPIExample", IAssetLoaderSystem.EntryPoint.InGame);
+TimberAPI.AssetRegistry.AddSceneAssets("TimberAPIExample");
 ```
 Custom asset root location:
 ```c#
-TimberAPI.AssetRegistry.AddSceneAssets("TimberAPIExample", IAssetLoaderSystem.EntryPoint.InGame, new []{ "assets", "ingame" });
+TimberAPI.AssetRegistry.AddSceneAssets("TimberAPIExample", SceneEntryPoint.InGame, new []{ "assets", "ingame" });
 ```
 2. `IAssetLoader` will automatically be injected into bound classes, use it to fetch loaded assets
 ```c#

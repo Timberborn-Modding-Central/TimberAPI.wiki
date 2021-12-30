@@ -39,16 +39,7 @@ TimberAPI.Localization.AddLabel("ExampleMod.ToolGroups.ExampleToolGroup", "Examp
 ```
 
 ## UIBuilder
-1. Inject UIBuilder into a configurated class
-2. Build any visual element with the timberborn components
-```c#
-public UIBuilderFragmentExample(IUIBuilder builder)
-{
-    builder.CreateComponentBuilder()
-        .AddButton("First Button", name: "firstButton")
-        ...
-        .Build();
-}
+TODO: Update to v2
 ```
 
 ## Asset Loader

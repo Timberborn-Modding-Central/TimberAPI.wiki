@@ -6,7 +6,7 @@ TimberAPI is a work in progress. We aim to make an API which enables the easier 
 ## Start Here
 These guides assumes that you have [BepInEx installed](https://timberborn.fandom.com/wiki/Modding#Requirements)
 
-Follow the plugin start. Most APIs will be used from your [Awake in a BepInEx BaseUnityPlugin](https://docs.bepinex.dev/master/articles/dev_guide/plugin_tutorial/2_plugin_start.html)
+### [Beginners Guide to Modding Timberborn](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/Beginners-Guide-to-Modding-Timberborn)
 
 # Guides
 ### [TimberAPI Feature Guide](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/TimberAPI-Feature-Guide)

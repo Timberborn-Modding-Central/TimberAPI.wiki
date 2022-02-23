@@ -1,14 +1,18 @@
 # Timberborn Modding
 **Welcome to the TimberAPI wiki!**
 
-TimberAPI is a work in progress. We aim to make an API which enables the easier creation of Mods. We will also document some non-API related Timberborn code here soon.
+TimberAPI makes it easier for modders to create mods for Timberborn. It provides an API which enables direct interaction with the game code and simplifies common things such as events and ui elements.
+
+This wiki aims to be a place for anyone interested in Timberborn modding! Everything is a work in progress, contributions are welcome.
 
 ## Start Here
-These guides assumes that you have [BepInEx installed](https://timberborn.fandom.com/wiki/Modding#Requirements)
+### [Using Mods](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/Using-Mods)
+How to install mods, where to find them, and more!
 
-### [Beginners Guide to Modding Timberborn](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/Beginners-Guide-to-Modding-Timberborn)
+### [Making Mods](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/Making-Mods)
+The beginners guide to making mods for Timberborn!
 
-# Guides
+# TimberAPI Guides
 ### [TimberAPI Feature Guide](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/TimberAPI-Feature-Guide)
 The main documentation of TimberAPI features with examples
 ### [Dependency Injection Guide](https://github.com/Timberborn-Modding-Central/TimberAPI/wiki/Dependency-Injection)

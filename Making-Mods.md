@@ -53,3 +53,6 @@ An in-depth guide to how to use Dependency Injection
 ## Example Plugin
 While developing TimberAPI we created a fully functioning mod to showcase how to use various TimberAPI functionalities:
 https://github.com/Timberborn-Modding-Central/TimberAPI/tree/main/TimberAPIExample
+
+It's also helpful to look at existing mods code such as 
+https://github.com/hawkfalcon/Timberborn-Mods
